@@ -1,0 +1,100 @@
+:root {
+  font-family: system-ui, Avenir, Helvetica, Arial, sans-serif;
+  line-height: 1.5;
+  font-weight: 400;
+
+  color-scheme: light dark;
+  color: rgba(255, 255, 255, 0.87);
+  background-color: #242424;
+
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+body {
+  max-width: 1200px;
+  margin: 0 auto;
+  display: flex;
+  /* justify-content: center;
+  align-items: center; */
+  min-width: 320px;
+  min-height: 100vh;
+}
+
+h1 {
+  font-size: 2em;
+  line-height: 1.1;
+  color: cornflowerblue;
+}
+
+
+@media (prefers-color-scheme: light) {
+  :root {
+    color: #213547;
+    background-color: #ffffff;
+  }
+  a:hover {
+    color: #747bff;
+  }
+  button {
+    background-color: #f9f9f9;
+  }
+}
+
+label{
+  margin: 5px;
+  font-size: 1.2em;
+  color: cornflowerblue;
+}
+
+select{
+  padding: 10px;
+  border-radius: 7px;
+  margin: 5px;
+}
+
+.card{
+  border: 1px solid cornflowerblue;
+  border-radius: 7px;
+  box-shadow: 10px 5px 5px gainsboro;
+  margin: 10px;
+  width: 630px;
+}
+
+.card h3, p{
+  margin-bottom: 0;
+}
+.card h4{
+  margin-top: 0;
+}
+
+.card.active {
+  border-left-color: #2C62D0;
+  border-left-width: 15px;
+  border-right-color: #2C62D0;
+  border-right-width: 15px;
+}
+
+.card.inactive{
+    color: #B0C4DE;
+    border-left-color: #B0C4DE;
+    border-left-width: 15px;
+    border-right-color: #B0C4DE;
+    border-right-width: 15px;
+}
+
+@media (max-width: 768px) {
+  .card {
+    width: 100%;
+    max-width: 630px;
+  }
+}
+
+@media (max-width: 480px) {
+  .card {
+    margin: 5px;
+    padding: 8px;
+  }
+}
